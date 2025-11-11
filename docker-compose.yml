@@ -1,0 +1,7 @@
+services:
+  tests:
+    build: .
+    environment:
+      BASE_URL: http://host.docker.internal:8080
+    volumes:
+      - ~/.m2:/root/.m2
