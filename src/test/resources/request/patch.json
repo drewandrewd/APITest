@@ -1,0 +1,9 @@
+{
+  "addition": {
+    "additional_info": "Обновлённые сведения",
+    "additional_number": 321
+  },
+  "important_numbers": [7, 8, 9],
+  "title": "Новый заголовок",
+  "verified": false
+}
